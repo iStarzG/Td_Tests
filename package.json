@@ -1,0 +1,25 @@
+{
+  "name": "td-tests",
+  "version": "1.0.0",
+  "description": "Автотесты Playwright для карточки авто m53.ru: виджеты \"Рассчитать кредит\" и \"Оценить автомобиль\".",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:ui": "playwright test --ui",
+    "test:report": "playwright show-report",
+    "report": "playwright show-report"
+  },
+  "keywords": [
+    "playwright",
+    "qa",
+    "automation",
+    "m53",
+    "tradedealer"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1"
+  }
+}
